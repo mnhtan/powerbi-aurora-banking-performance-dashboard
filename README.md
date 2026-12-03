@@ -1,4 +1,18 @@
-# 🏦 Aurora Banking Performance Dashboard | Power BI
+# Aurora Banking Performance Dashboard
+
+A Power BI report for retail banking teams to review transaction activity, customer value, merchant performance, and risk signals in one place.
+
+## At a glance
+
+[![Preview: Aurora Banking Performance Dashboard](image/overview.png)](image/overview.png)
+
+Start with the overview, then drill into [Customer](image/customer.png), [Merchant](image/merchant.png), or [Risk](image/risk.png). The previews open without Power BI or a login.
+
+## Get started
+
+Open [Aurora_Banking_Dashboard.pbix](Aurora_Banking_Dashboard.pbix) in Power BI Desktop for the interactive report. The [source workbook files](Dataset/) and [data model](image/datamodel.png) are included.
+
+---
 
 ![Cover](image/cover.png)
 
